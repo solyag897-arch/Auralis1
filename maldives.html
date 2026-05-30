@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Maldives Package</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f5f5f5;
+}
+
+/* NAVBAR */
+
+nav{
+    height:75px;
+    display:flex;
+    align-items:center;
+    gap:35px;
+    padding:0 30px;
+    background:white;
+}
+
+.logo{
+    font-size:42px;
+    font-family:Georgia, serif;
+    color:#2e5661;
+}
+
+nav a{
+    text-decoration:none;
+    color:#214c57;
+    font-size:22px;
+    padding:8px 14px;
+    border-radius:15px;
+    transition:0.3s;
+}
+
+nav a:hover,
+nav a.active{
+    background:#859781;
+    color:white;
+}
+
+.links{
+    display:flex;
+    gap:30px;
+}
+
+.links a{
+    text-decoration:none;
+    color:#214c57;
+    font-size:24px;
+    padding:10px 18px;
+    border-radius:20px;
+    transition:0.3s;
+}
+
+.links a:hover,
+.links a.active{
+    background:#859781;
+    color:white;
+}
+
+.icons{
+    display:flex;
+    gap:40px;
+    font-size:32px;
+    color:#859781;
+}
+
+/* HERO */
+
+.hero{
+    width:98%;
+    height:500px;
+    margin:20px auto;
+    border-radius:25px;
+    overflow:hidden;
+    position:relative;
+
+    background:
+    linear-gradient(rgba(0,0,0,0.1), rgba(0,0,0,0.1)),
+    url('https://images.unsplash.com/photo-1573843981267-be1999ff37cd?q=80&w=1600&auto=format&fit=crop');
+
+    background-size:cover;
+    background-position:center;
+}
+
+/* BOX */
+
+.package-box{
+    width:520px;
+    background:white;
+    border-radius:35px;
+    padding:28px;
+    position:absolute;
+    top:25px;
+    left:25px;
+}
+
+/* العنوان */
+
+.package-box h1{
+    font-size:32px;
+    line-height:1.05;
+    color:#1d4653;
+    margin-bottom:18px;
+    font-weight:bold;
+}
+
+/* الوصف */
+
+.package-box p{
+    font-size:22px;
+    line-height:1.6;
+    margin-bottom:35px;
+}
+
+/* الموقع */
+
+.location{
+    font-size:26px;
+    color:#8b9b7c;
+    margin-bottom:25px;
+}
+
+/* الأيام */
+
+.days{
+    font-size:26px;
+    color:#8b9b7c;
+    margin-bottom:40px;
+}
+
+/* السعر */
+
+.price{
+    font-size:65px;
+    color:#8b9b7c;
+    font-weight:bold;
+    line-height:1;
+}
+
+.price span{
+    font-size:28px;
+}
+
+/* INFO BAR */
+
+.info-bar{
+    width:98%;
+    margin:auto;
+    background:#d8ddd7;
+    border-radius:20px;
+    display:flex;
+    justify-content:space-around;
+    padding:20px;
+}
+
+.item{
+    text-align:center;
+}
+
+.item h3{
+    color:#214b57;
+    margin-bottom:10px;
+}
+
+.item p{
+    font-size:28px;
+}
+
+/* DETAILS */
+
+.details{
+    width:95%;
+    margin:40px auto;
+    display:flex;
+    justify-content:space-between;
+}
+
+.left,
+.right{
+    width:48%;
+}
+
+.left h2,
+.right h2{
+    color:#214b57;
+    margin-bottom:15px;
+    font-size:40px;
+}
+
+.left p,
+.right p{
+    font-size:22px;
+    line-height:1.6;
+}
+
+/* BUTTON */
+
+.book-box{
+    width:92%;
+    margin:50px auto;
+    background:#c7d1c2;
+    border-radius:50px;
+    padding:25px 40px;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.book-text h1{
+    font-size:45px;
+}
+
+.book-text p{
+    font-size:22px;
+    margin-top:5px;
+}
+
+.book-btn{
+    background:#7b9275;
+    color:black;
+    padding:22px 35px;
+    border-radius:40px;
+    font-size:25px;
+    border:none;
+    cursor:pointer;
+    font-weight:bold;
+    transition:0.3s;
+    text-decoration:none;
+}
+
+.book-btn:hover{
+    transform:scale(1.08);
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+
+    <div class="logo">Auralis</div>
+
+    <a href="index.html">Home</a>
+
+    <a href="packages.html">Packages</a>
+
+    <a href="compare.html">Compare</a>
+
+    <a href="gallery.html">Gallery</a>
+
+    <a href="booking.html">Booking</a>
+
+    <a href="contact.html">Contact</a>
+
+</nav>
+
+<!-- HERO -->
+
+<div class="hero">
+
+    <div class="package-box">
+
+        <h1>
+    Maldives Eco<br>
+    Escape
+</h1>
+
+        <p>
+            Experience the beauty of the Maldives
+            with crystal clear waters, white sandy
+            beaches, and sustainable luxury.
+        </p>
+
+        <div class="location">📍 Maldives</div>
+
+        <div class="days">🗓 5 Days / 4 Nights</div>
+
+        <div class="price">
+            SAR 14,500 <span>per person</span>
+        </div>
+
+    </div>
+
+</div>
+
+<!-- INFO BAR -->
+
+<div class="info-bar">
+
+    <div class="item">
+        <h3>Duration</h3>
+        <p>5 Days / 4 Nights</p>
+    </div>
+
+    <div class="item">
+        <h3>Hotel Type</h3>
+        <p>Eco Resort</p>
+    </div>
+
+    <div class="item">
+        <h3>Group Size</h3>
+        <p>2/3</p>
+    </div>
+
+    <div class="item">
+        <h3>Best Season</h3>
+        <p>Nov - Apr</p>
+    </div>
+
+</div>
+
+<!-- DETAILS -->
+
+<div class="details">
+
+    <div class="left">
+
+        <h2>About This Package</h2>
+
+        <p>
+            Enjoy an unforgettable eco-friendly escape
+            in the Maldives. Stay in a beautiful
+            overwater eco-resort and explore the natural
+            wonders of this tropical paradise while
+            supporting marine conservation and local communities.
+        </p>
+
+        <br><br>
+
+        <h2>Included Activities</h2>
+
+        <p>
+            Snorkeling in vibrant coral reefs<br>
+            Island hopping and beach relaxation<br>
+            Sunset dolphin cruise<br>
+            Beach cleanup activity<br>
+            Visit to local island community
+        </p>
+
+    </div>
+
+    <div class="right">
+
+        <h2>Transportation</h2>
+
+        <p>
+            ✈ Round-trip flight<br>
+            Jeddah (JED) → Male (MLE)
+            <br><br>
+
+            🚤 Speedboat transfer<br>
+            Male → Resort
+        </p>
+
+    </div>
+
+</div>
+
+<!-- BOOK -->
+
+<div class="book-box">
+
+    <div class="book-text">
+
+        <h1>Ready to start your journey</h1>
+
+        <p>
+            Book now and create memories that last a lifetime.
+        </p>
+
+    </div>
+
+   <a href="booking.html?package=Maldives Eco Escape&price=14500" class="book-btn">
+    Book This Package
+</a>
+
+</div>
+
+</body>
+</html>

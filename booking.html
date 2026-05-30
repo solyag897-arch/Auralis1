@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Booking</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f3f3f3;
+}
+
+/* NAVBAR */
+
+nav{
+    height:75px;
+    display:flex;
+    align-items:center;
+    gap:35px;
+    padding:0 30px;
+    background:white;
+}
+
+.logo{
+    font-size:42px;
+    font-family:Georgia, serif;
+    color:#2e5661;
+}
+
+nav a{
+    text-decoration:none;
+    color:#214c57;
+    font-size:22px;
+    padding:8px 14px;
+    border-radius:15px;
+    transition:0.3s;
+}
+
+nav a:hover,
+nav a.active{
+    background:#859781;
+    color:white;
+}
+.links{
+    display:flex;
+    gap:30px;
+}
+
+.links a{
+    text-decoration:none;
+    color:#214c57;
+    font-size:24px;
+    padding:10px 18px;
+    border-radius:20px;
+    transition:0.3s;
+}
+
+.links a:hover,
+.links a.active{
+    background:#859781;
+    color:white;
+}
+
+.container{
+    width:95%;
+    margin:20px auto;
+    background:white;
+    display:flex;
+    border-radius:20px;
+    overflow:hidden;
+}
+
+/* LEFT */
+
+.left{
+    width:50%;
+    padding:40px;
+}
+
+.left h1{
+    font-size:60px;
+    color:#1d4653;
+}
+
+.left p{
+    margin-top:10px;
+    color:#4f6770;
+    font-size:18px;
+}
+
+/* FORM */
+
+.form{
+    margin-top:40px;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:25px;
+}
+
+.input-box{
+    display:flex;
+    flex-direction:column;
+}
+
+.input-box label{
+    margin-bottom:8px;
+    color:#32535f;
+}
+
+.input-box input,
+.input-box select{
+    padding:15px;
+    border:2px solid #d7d7d7;
+    font-size:16px;
+    outline:none;
+}
+
+/* PRICE */
+
+.bottom{
+    margin-top:60px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.price h2{
+    color:#7b9275;
+    font-size:18px;
+}
+
+.price h1{
+    font-size:50px;
+}
+
+.btn{
+    background:#7b9275;
+    color:white;
+    padding:18px 30px;
+    border:none;
+    border-radius:40px;
+    font-size:22px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.btn:hover{
+    transform:scale(1.05);
+}
+
+/* RIGHT */
+
+.right{
+    width:50%;
+}
+
+.right img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+.package-name{
+    color:#7b9275;
+    font-size:25px;
+    margin-top:15px;
+    font-weight:bold;
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+
+    <div class="logo">Auralis</div>
+
+    <a href="index.html">Home</a>
+
+    <a href="packages.html">Packages</a>
+
+    <a href="compare.html">Compare</a>
+
+    <a href="gallery.html">Gallery</a>
+
+    <a href="booking.html">Booking</a>
+
+    <a href="contact.html">Contact</a>
+
+</nav>
+
+<div class="container">
+
+    <!-- LEFT -->
+
+    <div class="left">
+
+        <h1>Book Your Trip</h1>
+
+        <p>
+            Complete the form below to reserve your next journey with Auralis
+        </p>
+
+        <div class="package-name" id="packageName"></div>
+
+        <div class="form">
+
+            <div class="input-box">
+                <label>Full Name</label>
+                <input type="text" placeholder="Enter your full name">
+            </div>
+
+            <div class="input-box">
+                <label>Email Address</label>
+                <input type="email" placeholder="Enter your email">
+            </div>
+
+            <div class="input-box">
+                <label>Phone Number</label>
+                <input type="text" placeholder="Enter your phone number">
+            </div>
+
+            <div class="input-box">
+                <label>Number of Travelers</label>
+                <select>
+                    <option>Select number</option>
+                    <option>1</option>
+                    <option>2</option>
+                    <option>3</option>
+                    <option>4</option>
+                </select>
+            </div>
+
+            <div class="input-box">
+                <label>Destination Choice</label>
+              <select id="destination">
+    <option value="14500">Maldives</option>
+    <option value="12000">Italy</option>
+    <option value="9800">Spain</option>
+    <option value="11000">Moscow</option>
+</select>
+            </div>
+
+            <div class="input-box">
+                <label>Date of Travel</label>
+                <input type="date">
+            </div>
+
+        </div>
+
+        <div class="bottom">
+
+            <div class="price">
+                <h2>Estimated Price</h2>
+                <h1 id="price">SAR 14,500</h1>
+            </div>
+
+            <button class="btn">
+                Confirm Booking
+            </button>
+
+        </div>
+
+    </div>
+
+    <!-- RIGHT -->
+
+    <div class="right">
+
+        <img src="https://images.unsplash.com/photo-1573843981267-be1999ff37cd?q=80&w=1600&auto=format&fit=crop">
+
+    </div>
+
+</div>
+
+<script>
+
+/* قراءة البيانات من الرابط */
+
+const params = new URLSearchParams(window.location.search);
+
+const packageName = params.get("package");
+const price = params.get("price");
+
+/* عرض البيانات */
+
+if(packageName){
+    document.getElementById("packageName").innerHTML = packageName;
+}
+
+if(price){
+    document.getElementById("price").innerHTML = "SAR " + price;
+}
+
+const destination = document.getElementById("destination");
+
+destination.addEventListener("change", function(){
+
+    const selectedPrice = this.value;
+
+    document.getElementById("price").innerHTML =
+    "SAR " + selectedPrice;
+
+});
+</script>
+
+</body>
+</html>

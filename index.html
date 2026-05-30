@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Auralis</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:white;
+}
+
+/* NAVBAR */
+
+nav{
+    height:75px;
+    display:flex;
+    align-items:center;
+    gap:35px;
+    padding:0 30px;
+    background:white;
+}
+
+.logo{
+    font-size:42px;
+    font-family:Georgia, serif;
+    color:#2e5661;
+}
+
+nav a{
+    text-decoration:none;
+    color:#214c57;
+    font-size:22px;
+    padding:8px 14px;
+    border-radius:15px;
+    transition:0.3s;
+}
+
+nav a:hover,
+nav a.active{
+    background:#859781;
+    color:white;
+}
+
+.links a{
+    text-decoration:none;
+    color:#214c57;
+    font-size:24px;
+    padding:10px 18px;
+    border-radius:20px;
+    transition:0.3s;
+}
+
+
+.links a:hover,
+.links a.active{
+    background:#859781;
+    color:white;
+    transform:scale(1.08);
+}
+
+.icons{
+    display:flex;
+    gap:40px;
+    font-size:32px;
+    color:#859781;
+}
+
+/* HERO SECTION */
+
+.hero{
+    width:94%;
+    height:640px;
+    margin:auto;
+    border-radius:30px;
+    overflow:hidden;
+
+    background:
+    linear-gradient(rgba(0,0,0,0.25), rgba(0,0,0,0.25)),
+    url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1600&auto=format&fit=crop');
+
+    background-size:cover;
+    background-position:center;
+
+    display:flex;
+    justify-content:center;
+    align-items:flex-start;
+}
+
+.content{
+    text-align:center;
+    color:white;
+    margin-top:80px;
+}
+
+.content h2{
+    font-size:55px;
+    font-weight:300;
+}
+
+.content h1{
+    font-size:160px;
+    font-family:Georgia, serif;
+    color:#8d9f84;
+
+    text-shadow:
+    10px 10px 0 rgba(0,0,0,0.45);
+}
+
+.content p{
+    font-size:22px;
+    line-height:1.5;
+    margin-top:10px;
+    font-weight:bold;
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+
+    <div class="logo">Auralis</div>
+
+    <a href="index.html">Home</a>
+
+    <a href="packages.html">Packages</a>
+
+    <a href="compare.html">Compare</a>
+
+    <a href="gallery.html">Gallery</a>
+
+    <a href="booking.html">Booking</a>
+
+    <a href="contact.html">Contact</a>
+
+</nav>
+
+<section class="hero">
+
+    <div class="content">
+
+        <h2>Welcome to</h2>
+
+        <h1>Auralis</h1>
+
+        <p>
+            Enjoy amazing trips to natural destinations with our eco-friendly
+            travel packages.<br>
+            We make your journey easy, comfortable, and responsible
+        </p>
+
+    </div>
+
+</section>
+
+<script>
+
+const links = document.querySelectorAll(".links a");
+
+links.forEach(link => {
+
+    link.addEventListener("click", function(){
+
+        links.forEach(item =>
+            item.classList.remove("active")
+        );
+
+        this.classList.add("active");
+
+    });
+
+});
+
+</script>
+
+</body>
+</html>

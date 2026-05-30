@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Compare Packages</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f5f5f5;
+}
+
+nav{
+    height:70px;
+    display:flex;
+    align-items:center;
+    padding:0 35px;
+    gap:35px;
+    background:white;
+}
+
+.logo{
+    font-size:38px;
+    font-family:Georgia, serif;
+    color:#2e5661;
+}
+
+nav a{
+    text-decoration:none;
+    color:#214c57;
+    font-size:18px;
+    padding:8px 14px;
+    border-radius:15px;
+    transition:0.3s;
+}
+
+nav a:hover,
+nav a.active{
+    background:#859781;
+    color:white;
+}
+
+h1{
+    text-align:center;
+    color:#173d4b;
+    font-size:42px;
+    margin:20px 0;
+}
+
+table{
+    width:88%;
+    margin:auto;
+    border-collapse:collapse;
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 0 10px rgba(0,0,0,0.12);
+}
+
+th, td{
+    border:1px solid #d8e1e2;
+    padding:18px;
+    text-align:center;
+    color:#173d4b;
+}
+
+th{
+    background:#f2f8f9;
+    font-size:17px;
+}
+
+td{
+    font-size:15px;
+}
+
+.price{
+    color:#2c8b8b;
+    font-weight:bold;
+}
+
+.icon{
+    font-size:35px;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <div class="logo">Auralis</div>
+    <a href="index.html">Home</a>
+    <a href="packages.html">Packages</a>
+    <a href="compare.html" class="active">Compare</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="booking.html">Booking</a>
+    <a href="contact.html">Contact</a>
+</nav>
+
+<h1>Compare Packages</h1>
+
+<table>
+    <tr>
+        <th>PACKAGE NAME</th>
+        <th><div class="icon">🌴</div>Maldives<br>Eco Escape</th>
+        <th><div class="icon">🏘️</div>Amalfi Coast<br>Retreat</th>
+        <th><div class="icon">🏰</div>Seville<br>Culture Tour</th>
+        <th><div class="icon">⛰️</div>Swiss Alpine<br>Getaway</th>
+    </tr>
+
+    <tr>
+        <th>DESTINATION</th>
+        <td>Maldives</td>
+        <td>Italy</td>
+        <td>Spain</td>
+        <td>Switzerland</td>
+    </tr>
+
+    <tr>
+        <th>DURATION</th>
+        <td>5 Days / 4 Nights</td>
+        <td>6 Days / 5 Nights</td>
+        <td>4 Days / 3 Nights</td>
+        <td>7 Days / 6 Nights</td>
+    </tr>
+
+    <tr>
+        <th>PRICE</th>
+        <td class="price">SAR 4,500</td>
+        <td class="price">SAR 4,200</td>
+        <td class="price">SAR 3,650</td>
+        <td class="price">SAR 5,100</td>
+    </tr>
+
+    <tr>
+        <th>HOTEL TYPE</th>
+        <td>Eco Resort</td>
+        <td>Boutique Hotel</td>
+        <td>City Hotel</td>
+        <td>Mountain Lodge</td>
+    </tr>
+
+    <tr>
+        <th>TRANSPORTATION</th>
+        <td>Flight + Speedboat</td>
+        <td>Flight + Private Transfer</td>
+        <td>Flight + Local Transport</td>
+        <td>Flight + Train</td>
+    </tr>
+
+    <tr>
+        <th>INCLUDED SERVICES</th>
+        <td>Breakfast, Airport Transfer,<br>Eco Activities, Snorkeling Experience</td>
+        <td>Breakfast, Guided Tour,<br>Airport Transfer, Wine Tasting</td>
+        <td>Breakfast, City Tour,<br>Museum Entry, Airport Transfer</td>
+        <td>Breakfast, Mountain Tour,<br>Scenic Train Ride, Airport Transfer</td>
+    </tr>
+
+    <tr>
+        <th>BEST FOR</th>
+        <td>♡ Couples / Relaxation</td>
+        <td>📷 Scenic Leisure</td>
+        <td>🏛️ Culture Lovers</td>
+        <td>△ Nature & Hiking</td>
+    </tr>
+</table>
+
+</body>
+</html>
